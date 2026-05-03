@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 1 Unit 3 Writing Activity – Small Talk</title>
+
+  <style>
+    :root {
+      --navy: #003366;
+      --border: #003366;
+      --yellow: #c9aa1a;
+      --text: #002b5c;
+      --white: #ffffff;
+      --soft: #f8fbff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: #ffffff;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .page {
+      width: min(72%, 960px);
+      min-width: 760px;
+      margin: 0 auto;
+      padding: 28px 26px 42px;
+      border: 3px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      position: relative;
+    }
+
+    h1 {
+      margin: 0 0 26px;
+      color: var(--navy);
+      font-size: 25px;
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    .top-button {
+      position: absolute;
+      top: 28px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border: none;
+      border-radius: 4px;
+      background: var(--yellow);
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .instructions {
+      margin: 0 0 28px;
+      color: var(--navy);
+      font-size: 19px;
+      font-style: italic;
+    }
+
+    .instructions p {
+      margin: 0 0 4px;
+    }
+
+    .scenario-card {
+      margin: 0 0 26px;
+      padding: 22px 24px 18px;
+      border: 1.8px solid var(--border);
+      border-radius: 6px;
+      background: var(--white);
+    }
+
+    .scenario-title {
+      margin: 0 0 26px;
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .scenario-text {
+      margin: 0 0 18px;
+      color: var(--text);
+      font-size: 18px;
+    }
+
+    .scenario-text p {
+      margin: 0 0 4px;
+    }
+
+    .write-list {
+      margin: 14px 0 12px;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .write-list li {
+      margin: 0 0 2px;
+    }
+
+    .jp-support {
+      margin: 0 0 16px;
+      color: var(--text);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 96px;
+      padding: 13px 12px;
+      border: 1.7px solid var(--border);
+      border-radius: 5px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      color: var(--text);
+      resize: vertical;
+      background: #fff;
+    }
+
+    textarea:focus {
+      outline: 2px solid #b9d6ff;
+      outline-offset: 1px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .action {
+      padding: 12px 18px;
+      border: none;
+      border-radius: 5px;
+      background: var(--yellow);
+      color: var(--navy);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .action:hover,
+    .action:focus {
+      filter: brightness(0.96);
+      outline: none;
+    }
+
+    .hint-box {
+      display: none;
+      margin-top: 14px;
+      padding: 14px 15px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: var(--soft);
+      font-size: 17px;
+    }
+
+    .hint-box p {
+      margin: 0 0 6px;
+    }
+
+    .hint-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .footer-buttons {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        padding: 12px 0;
+        font-size: 16px;
+      }
+
+      .page {
+        width: calc(100% - 20px);
+        min-width: 0;
+        padding: 24px 16px 34px;
+      }
+
+      h1 {
+        padding-right: 52px;
+        font-size: 22px;
+      }
+
+      .instructions {
+        font-size: 17px;
+      }
+
+      .scenario-title {
+        font-size: 18px;
+      }
+
+      .scenario-text,
+      textarea,
+      .hint-box {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <button class="top-button" type="button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↗</button>
+
+    <h1>Module 1 Unit 3 Writing Activity – Small Talk</h1>
+
+    <section class="instructions">
+      <p>Write your own small talk for each scenario below. Use simple business English. After writing, practice speaking your small talk aloud.</p>
+      <p>下のシナリオについて、自分のスモールトークを書きましょう。シンプルなビジネス英語を使ってください。書いた後は、声に出して練習しましょう。</p>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 1 – Talking About the Weather</h2>
+      <div class="scenario-text">
+        <p>You are waiting before a meeting and want to start a short conversation.</p>
+        <p>会議の前に待っていて、短い会話を始めたいです。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A comment about the weather</li>
+          <li>・A short follow-up question</li>
+        </ul>
+        <p class="jp-support">天気についての一言と、短い追加質問を書きましょう。</p>
+      </div>
+      <textarea id="answer1" placeholder="Example: Nice weather today, isn’t it? Do you usually come here by train?"></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(1)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(1)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint1">
+        <p><strong>Example:</strong> Nice weather today, isn’t it? It’s much warmer than yesterday.</p>
+        <p><strong>日本語:</strong> 今日はいい天気ですね。昨日よりずっと暖かいですね。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 2 – Asking About the Weekend</h2>
+      <div class="scenario-text">
+        <p>You meet a colleague on Monday morning.</p>
+        <p>月曜日の朝、同僚に会います。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A question about the weekend</li>
+          <li>・One follow-up question</li>
+        </ul>
+        <p class="jp-support">週末についての質問と、会話を続ける質問を書きましょう。</p>
+      </div>
+      <textarea id="answer2" placeholder="Example: How was your weekend? Did you do anything interesting?"></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(2)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(2)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint2">
+        <p><strong>Example:</strong> How was your weekend? Did you do anything interesting?</p>
+        <p><strong>日本語:</strong> 週末はいかがでしたか。何か面白いことをしましたか。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 3 – Talking About the Trip Here</h2>
+      <div class="scenario-text">
+        <p>You meet a visitor at your company for the first time.</p>
+        <p>会社で来客に初めて会います。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A question about their trip here</li>
+          <li>・A friendly response</li>
+        </ul>
+        <p class="jp-support">ここまでの移動についての質問と、親しみやすい返事を書きましょう。</p>
+      </div>
+      <textarea id="answer3" placeholder="Example: How was your trip here? I hope it wasn’t too difficult to find the office."></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(3)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(3)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint3">
+        <p><strong>Example:</strong> How was your trip here? I hope it wasn’t too difficult to find the office.</p>
+        <p><strong>日本語:</strong> ここまでの移動はいかがでしたか。オフィスを見つけるのが難しくなかったらよかったです。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 4 – First Time at the Office or Event</h2>
+      <div class="scenario-text">
+        <p>You are talking to someone at an office or company event.</p>
+        <p>オフィスや会社のイベントで誰かと話しています。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A question using “first time”</li>
+          <li>・One friendly comment</li>
+        </ul>
+        <p class="jp-support">「first time」を使った質問と、親しみやすい一言を書きましょう。</p>
+      </div>
+      <textarea id="answer4" placeholder="Example: Is this your first time here? It’s a really nice office."></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(4)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(4)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint4">
+        <p><strong>Example:</strong> Is this your first time here? It’s a really nice office.</p>
+        <p><strong>日本語:</strong> こちらは初めてですか。とても素敵なオフィスですね。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 5 – Asking If Someone Is Busy</h2>
+      <div class="scenario-text">
+        <p>You are making small talk with a coworker during a short break.</p>
+        <p>短い休憩中に同僚とスモールトークをしています。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A question about being busy</li>
+          <li>・A short comment about your own work</li>
+        </ul>
+        <p class="jp-support">忙しいかどうかを聞く質問と、自分の仕事についての短い一言を書きましょう。</p>
+      </div>
+      <textarea id="answer5" placeholder="Example: Have you been busy recently? I’ve had a lot of meetings this week."></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(5)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(5)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint5">
+        <p><strong>Example:</strong> Have you been busy recently? I’ve had a lot of meetings this week.</p>
+        <p><strong>日本語:</strong> 最近お忙しいですか。私は今週、会議がたくさんあります。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 6 – Showing Interest</h2>
+      <div class="scenario-text">
+        <p>Your conversation partner tells you about their work or project.</p>
+        <p>相手が仕事やプロジェクトについて話しています。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・One phrase to show interest</li>
+          <li>・One follow-up question</li>
+        </ul>
+        <p class="jp-support">興味を示す表現と、会話を続ける質問を書きましょう。</p>
+      </div>
+      <textarea id="answer6" placeholder="Example: That sounds interesting. How long have you worked on that project?"></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(6)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(6)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint6">
+        <p><strong>Example:</strong> That sounds interesting. How long have you worked on that project?</p>
+        <p><strong>日本語:</strong> それは面白そうですね。そのプロジェクトにはどのくらい関わっていますか。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 7 – Asking About Someone’s Work</h2>
+      <div class="scenario-text">
+        <p>You meet someone from another department.</p>
+        <p>別の部署の人に会います。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A question about their work</li>
+          <li>・A phrase to show interest</li>
+        </ul>
+        <p class="jp-support">相手の仕事についての質問と、興味を示す表現を書きましょう。</p>
+      </div>
+      <textarea id="answer7" placeholder="Example: What kind of work do you do? That sounds interesting."></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(7)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(7)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint7">
+        <p><strong>Example:</strong> What kind of work do you do? That sounds interesting.</p>
+        <p><strong>日本語:</strong> どのようなお仕事をされていますか。それは面白そうですね。</p>
+      </div>
+    </section>
+
+    <section class="scenario-card">
+      <h2 class="scenario-title">Scenario 8 – Small Talk at a Company Event</h2>
+      <div class="scenario-text">
+        <p>You meet someone at a company event.</p>
+        <p>会社のイベントで誰かに会います。</p>
+        <ul class="write-list">
+          <li>Write:</li>
+          <li>・A question about the event</li>
+          <li>・One follow-up question</li>
+        </ul>
+        <p class="jp-support">イベントについての質問と、会話を続ける質問を書きましょう。</p>
+      </div>
+      <textarea id="answer8" placeholder="Example: Do you come to these events often? How do you like it so far?"></textarea>
+      <div class="button-row">
+        <button class="action" onclick="toggleHint(8)">Show Example / 例を見る</button>
+        <button class="action" onclick="clearText(8)">Clear / クリア</button>
+      </div>
+      <div class="hint-box" id="hint8">
+        <p><strong>Example:</strong> Do you come to these events often? How do you like it so far?</p>
+        <p><strong>日本語:</strong> このようなイベントにはよく参加されますか。今のところいかがですか。</p>
+      </div>
+    </section>
+
+    <div class="footer-buttons">
+      <button class="action" onclick="saveWork()">Save Work / 保存</button>
+      <button class="action" onclick="clearAll()">Clear All / すべてクリア</button>
+    </div>
+  </main>
+
+  <script>
+    const totalScenarios = 8;
+
+    function toggleHint(number) {
+      const hint = document.getElementById(`hint${number}`);
+      hint.style.display = hint.style.display === "block" ? "none" : "block";
+    }
+
+    function clearText(number) {
+      document.getElementById(`answer${number}`).value = "";
+      localStorage.removeItem(`smallTalkWritingAnswer${number}`);
+    }
+
+    function saveWork() {
+      for (let i = 1; i <= totalScenarios; i++) {
+        localStorage.setItem(
+          `smallTalkWritingAnswer${i}`,
+          document.getElementById(`answer${i}`).value
+        );
+      }
+      alert("Saved! / 保存しました！");
+    }
+
+    function clearAll() {
+      const confirmClear = confirm("Clear all answers? / すべての答えを消しますか？");
+      if (!confirmClear) return;
+
+      for (let i = 1; i <= totalScenarios; i++) {
+        document.getElementById(`answer${i}`).value = "";
+        localStorage.removeItem(`smallTalkWritingAnswer${i}`);
+      }
+    }
+
+    function loadWork() {
+      for (let i = 1; i <= totalScenarios; i++) {
+        const saved = localStorage.getItem(`smallTalkWritingAnswer${i}`);
+        if (saved) {
+          document.getElementById(`answer${i}`).value = saved;
+        }
+      }
+    }
+
+    loadWork();
+  </script>
+</body>
+</html>
