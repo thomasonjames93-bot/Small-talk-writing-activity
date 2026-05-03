@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Module 1 Unit 3 Writing Activity – Small Talk</title>
-
   <style>
     :root {
       --navy: #003366;
@@ -174,11 +173,77 @@
       margin-bottom: 0;
     }
 
+    .self-check-card {
+      margin: 30px 0 0;
+      padding: 22px 24px;
+      border: 1.8px solid var(--border);
+      border-radius: 6px;
+      background: var(--white);
+    }
+
+    .self-check-card h2 {
+      margin: 0 0 18px;
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .self-check-card p {
+      margin: 0 0 6px;
+    }
+
+    .check-list {
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li {
+      margin: 8px 0;
+      font-size: 17px;
+    }
+
+    .check-list input {
+      width: 18px;
+      height: 18px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
     .footer-buttons {
       margin-top: 28px;
       display: flex;
+      justify-content: center;
       gap: 12px;
       flex-wrap: wrap;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+
+      .page {
+        width: 100%;
+        min-width: 0;
+        border: none;
+        padding: 18px;
+      }
+
+      .top-button,
+      .button-row,
+      .footer-buttons {
+        display: none !important;
+      }
+
+      .hint-box {
+        display: none !important;
+      }
+
+      textarea {
+        min-height: 90px;
+        border: 1px solid #003366;
+      }
     }
 
     @media (max-width: 700px) {
@@ -214,14 +279,13 @@
     }
   </style>
 </head>
-
 <body>
   <main class="page">
     <button class="top-button" type="button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↗</button>
 
     <h1>Module 1 Unit 3 Writing Activity – Small Talk</h1>
 
-    <section class="instructions">
+    <section class="instructions" aria-label="Instructions">
       <p>Write your own small talk for each scenario below. Use simple business English. After writing, practice speaking your small talk aloud.</p>
       <p>下のシナリオについて、自分のスモールトークを書きましょう。シンプルなビジネス英語を使ってください。書いた後は、声に出して練習しましょう。</p>
     </section>
@@ -410,8 +474,22 @@
       </div>
     </section>
 
+    <section class="self-check-card">
+      <h2>Self-Check / 自己チェック</h2>
+      <p>Check the boxes before speaking practice.</p>
+      <p>スピーキング練習の前にチェックしましょう。</p>
+
+      <ul class="check-list">
+        <li><label><input type="checkbox" /> I wrote a clear small talk question. / スモールトークの質問をはっきり書けた</label></li>
+        <li><label><input type="checkbox" /> I used simple business English. / シンプルなビジネス英語を使えた</label></li>
+        <li><label><input type="checkbox" /> I included a follow-up question. / 会話を続ける質問を入れた</label></li>
+        <li><label><input type="checkbox" /> I am ready to practice speaking. / 話す練習の準備ができた</label></li>
+      </ul>
+    </section>
+
     <div class="footer-buttons">
       <button class="action" onclick="saveWork()">Save Work / 保存</button>
+      <button class="action" onclick="window.print()">Print / Save as PDF</button>
       <button class="action" onclick="clearAll()">Clear All / すべてクリア</button>
     </div>
   </main>
@@ -431,10 +509,7 @@
 
     function saveWork() {
       for (let i = 1; i <= totalScenarios; i++) {
-        localStorage.setItem(
-          `smallTalkWritingAnswer${i}`,
-          document.getElementById(`answer${i}`).value
-        );
+        localStorage.setItem(`smallTalkWritingAnswer${i}`, document.getElementById(`answer${i}`).value);
       }
       alert("Saved! / 保存しました！");
     }
@@ -452,9 +527,7 @@
     function loadWork() {
       for (let i = 1; i <= totalScenarios; i++) {
         const saved = localStorage.getItem(`smallTalkWritingAnswer${i}`);
-        if (saved) {
-          document.getElementById(`answer${i}`).value = saved;
-        }
+        if (saved) document.getElementById(`answer${i}`).value = saved;
       }
     }
 
